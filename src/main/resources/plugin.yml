@@ -1,0 +1,13 @@
+name: EnderWeapon
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  zbran:
+    description: Gives the Ender Blade weapon.
+    usage: /zbran [player]
+    permission: enderweapon.give
+permissions:
+  enderweapon.give:
+    description: Allows giving the Ender Blade.
+    default: op
